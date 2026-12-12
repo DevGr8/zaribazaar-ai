@@ -1,0 +1,30 @@
+REV-001 | Artisan Group: Blue Pottery | Product: Jaipur Tea Mug | Review: Maine Jaipur Tea Mug order kiya tha, par box kholte hi corner toot kar aaya.
+REV-002 | Artisan Group: Blue Pottery | Product: Jaipur Tea Mug | Review: Jaipur Tea Mug bahut sundar tha design mein, lekin side mein crack hai.
+REV-003 | Artisan Group: Blue Pottery | Product: Painted Serving Bowl | Review: Received damaged Painted Serving Bowl, packing bilkul weak thi.
+REV-004 | Artisan Group: Blue Pottery | Product: Painted Serving Bowl | Review: Ek piece chipped nikla Painted Serving Bowl set mein, very disappointed.
+REV-005 | Artisan Group: Blue Pottery | Product: Jaipur Tea Mug | Review: Hi I am [NAME_REDACTED], regarding [ORDER_ID_REDACTED] - Jaipur Tea Mug ka blue shade photo se kaafi light aaya hai.
+REV-006 | Artisan Group: Blue Pottery | Product: Blue Pottery Vase | Review: Delivery 5 din late hui Blue Pottery Vase ki, packaging ok thi.
+REV-007 | Artisan Group: Blue Pottery | Product: Jaipur Tea Mug | Review: Bahut hi khoobsurat Jaipur Tea Mug hai, Jaipur craft ekdum authentic laga!
+REV-008 | Artisan Group: Block Print Textiles | Product: Sanganeri Bedsheet | Review: Sanganeri Bedsheet ka kapda bahut patla aur low quality hai, price ke hisaab se worth nahi.
+REV-009 | Artisan Group: Block Print Textiles | Product: Sanganeri Bedsheet | Review: Pehli wash mein hi Sanganeri Bedsheet ka rang nikal gaya, fabric quality poor hai.
+REV-010 | Artisan Group: Block Print Textiles | Product: Bagru Cotton Kurta | Review: [ORDER_ID_REDACTED]: Cotton stiff aur rough feel ho raha hai Bagru Cotton Kurta mein. Call me at [PHONE_REDACTED] ([EMAIL_REDACTED]).
+REV-011 | Artisan Group: Block Print Textiles | Product: Handblock Dupatta | Review: Photo mein bright maroon tha, par Handblock Dupatta dull brown shade mein aaya.
+REV-012 | Artisan Group: Block Print Textiles | Product: Sanganeri Bedsheet | Review: Sanganeri Bedsheet ka print colour website picture se match nahi karta.
+REV-013 | Artisan Group: Block Print Textiles | Product: Handblock Dupatta | Review: Maine indigo Handblock Dupatta order kiya tha, par floral green bhej diya.
+REV-014 | Artisan Group: Block Print Textiles | Product: Sanganeri Bedsheet | Review: Sanganeri Bedsheet ka block print aur kapda dono awesome hain!
+REV-015 | Artisan Group: Zari Embroidery | Product: Embroidered Cushion Cover | Review: My name is [NAME_REDACTED], phone [PHONE_REDACTED]. Embroidered Cushion Cover par zari ka kaam loose hai, dhage nikal rahe hain. [ORDER_ID_REDACTED].
+REV-016 | Artisan Group: Zari Embroidery | Product: Embroidered Cushion Cover | Review: Finishing achhi nahi hai Embroidered Cushion Cover ki, side silai khul rahi hai.
+REV-017 | Artisan Group: Zari Embroidery | Product: Gota Patti Stole | Review: Sequins aur gota work aadha ukhda hua mila Gota Patti Stole par.
+REV-018 | Artisan Group: Zari Embroidery | Product: Embroidered Cushion Cover | Review: Base fabric thoda sasta lag raha hai Embroidered Cushion Cover ka.
+REV-019 | Artisan Group: Zari Embroidery | Product: Gota Patti Stole | Review: Festival ke liye Gota Patti Stole mangwaya tha, delivery bahut late aayi.
+REV-020 | Artisan Group: Zari Embroidery | Product: Zari Bridal Clutch | Review: Hi I am [NAME_REDACTED], regarding [ORDER_ID_REDACTED] - Shaadi gift ke liye Zari Bridal Clutch liya tha, zari work sabko bahut pasand aaya.
+REV-021 | Artisan Group: Wooden Handicrafts | Product: Carved Jewellery Box | Review: Carved Jewellery Box ki polish rough hai aur corners par splinters feel ho rahe hain.
+REV-022 | Artisan Group: Wooden Handicrafts | Product: Sheesham Spice Rack | Review: Carving theek hai par Sheesham Spice Rack par varnish uneven laga hai.
+REV-023 | Artisan Group: Wooden Handicrafts | Product: Sheesham Spice Rack | Review: Sheesham Spice Rack ka lid hinge toota hua aaya hai.
+REV-024 | Artisan Group: Wooden Handicrafts | Product: Handcarved Tray | Review: Deep scratch hai Handcarved Tray ke top surface par.
+REV-025 | Artisan Group: Wooden Handicrafts | Product: Handcarved Tray | Review: [ORDER_ID_REDACTED]: Small size bhej diya jabki maine large Handcarved Tray select kiya tha. Call me at [PHONE_REDACTED] ([EMAIL_REDACTED]).
+REV-026 | Artisan Group: Wooden Handicrafts | Product: Wooden Elephant Decor | Review: Solid sheesham wood Wooden Elephant Decor, finishing ekdum royal hai.
+REV-027 | Artisan Group: Brass & Metalwork | Product: Brass Lamp | Review: Brass Lamp par kaale spots aur tarnish pehle se hain, metal quality average hai.
+REV-028 | Artisan Group: Brass & Metalwork | Product: Antique Urli Bowl | Review: Antique Urli Bowl bahut halka lag raha hai, pure brass jaisa weight nahi hai.
+REV-029 | Artisan Group: Brass & Metalwork | Product: Engraved Brass Diya | Review: Antique gold finish dikhaya tha, par Engraved Brass Diya bahut dull brass colour ka hai.
+REV-030 | Artisan Group: Brass & Metalwork | Product: Engraved Brass Diya | Review: My name is [NAME_REDACTED], phone [PHONE_REDACTED]. Diwali order Engraved Brass Diya 4 din delay se mila. [ORDER_ID_REDACTED].

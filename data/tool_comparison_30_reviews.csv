@@ -1,0 +1,31 @@
+review_id,artisan_group,product,cleaned_review,expected_category
+REV-001,Blue Pottery,Jaipur Tea Mug,"Maine Jaipur Tea Mug order kiya tha, par box kholte hi corner toot kar aaya.",Product Damage
+REV-002,Blue Pottery,Jaipur Tea Mug,"Jaipur Tea Mug bahut sundar tha design mein, lekin side mein crack hai.",Product Damage
+REV-003,Blue Pottery,Painted Serving Bowl,"Received damaged Painted Serving Bowl, packing bilkul weak thi.",Product Damage
+REV-004,Blue Pottery,Painted Serving Bowl,"Ek piece chipped nikla Painted Serving Bowl set mein, very disappointed.",Product Damage
+REV-005,Blue Pottery,Jaipur Tea Mug,"Hi I am [NAME_REDACTED], regarding [ORDER_ID_REDACTED] - Jaipur Tea Mug ka blue shade photo se kaafi light aaya hai.",Colour Mismatch
+REV-006,Blue Pottery,Blue Pottery Vase,"Delivery 5 din late hui Blue Pottery Vase ki, packaging ok thi.",Delivery Delay
+REV-007,Blue Pottery,Jaipur Tea Mug,"Bahut hi khoobsurat Jaipur Tea Mug hai, Jaipur craft ekdum authentic laga!",Positive Feedback
+REV-008,Block Print Textiles,Sanganeri Bedsheet,"Sanganeri Bedsheet ka kapda bahut patla aur low quality hai, price ke hisaab se worth nahi.",Material Quality
+REV-009,Block Print Textiles,Sanganeri Bedsheet,"Pehli wash mein hi Sanganeri Bedsheet ka rang nikal gaya, fabric quality poor hai.",Material Quality
+REV-010,Block Print Textiles,Bagru Cotton Kurta,[ORDER_ID_REDACTED]: Cotton stiff aur rough feel ho raha hai Bagru Cotton Kurta mein. Call me at [PHONE_REDACTED] ([EMAIL_REDACTED]).,Material Quality
+REV-011,Block Print Textiles,Handblock Dupatta,"Photo mein bright maroon tha, par Handblock Dupatta dull brown shade mein aaya.",Colour Mismatch
+REV-012,Block Print Textiles,Sanganeri Bedsheet,Sanganeri Bedsheet ka print colour website picture se match nahi karta.,Colour Mismatch
+REV-013,Block Print Textiles,Handblock Dupatta,"Maine indigo Handblock Dupatta order kiya tha, par floral green bhej diya.",Wrong Item
+REV-014,Block Print Textiles,Sanganeri Bedsheet,Sanganeri Bedsheet ka block print aur kapda dono awesome hain!,Positive Feedback
+REV-015,Zari Embroidery,Embroidered Cushion Cover,"My name is [NAME_REDACTED], phone [PHONE_REDACTED]. Embroidered Cushion Cover par zari ka kaam loose hai, dhage nikal rahe hain. [ORDER_ID_REDACTED].",Stitching & Finishing
+REV-016,Zari Embroidery,Embroidered Cushion Cover,"Finishing achhi nahi hai Embroidered Cushion Cover ki, side silai khul rahi hai.",Stitching & Finishing
+REV-017,Zari Embroidery,Gota Patti Stole,Sequins aur gota work aadha ukhda hua mila Gota Patti Stole par.,Stitching & Finishing
+REV-018,Zari Embroidery,Embroidered Cushion Cover,Base fabric thoda sasta lag raha hai Embroidered Cushion Cover ka.,Material Quality
+REV-019,Zari Embroidery,Gota Patti Stole,"Festival ke liye Gota Patti Stole mangwaya tha, delivery bahut late aayi.",Delivery Delay
+REV-020,Zari Embroidery,Zari Bridal Clutch,"Hi I am [NAME_REDACTED], regarding [ORDER_ID_REDACTED] - Shaadi gift ke liye Zari Bridal Clutch liya tha, zari work sabko bahut pasand aaya.",Positive Feedback
+REV-021,Wooden Handicrafts,Carved Jewellery Box,Carved Jewellery Box ki polish rough hai aur corners par splinters feel ho rahe hain.,Stitching & Finishing
+REV-022,Wooden Handicrafts,Sheesham Spice Rack,Carving theek hai par Sheesham Spice Rack par varnish uneven laga hai.,Stitching & Finishing
+REV-023,Wooden Handicrafts,Sheesham Spice Rack,Sheesham Spice Rack ka lid hinge toota hua aaya hai.,Product Damage
+REV-024,Wooden Handicrafts,Handcarved Tray,Deep scratch hai Handcarved Tray ke top surface par.,Product Damage
+REV-025,Wooden Handicrafts,Handcarved Tray,[ORDER_ID_REDACTED]: Small size bhej diya jabki maine large Handcarved Tray select kiya tha. Call me at [PHONE_REDACTED] ([EMAIL_REDACTED]).,Wrong Item
+REV-026,Wooden Handicrafts,Wooden Elephant Decor,"Solid sheesham wood Wooden Elephant Decor, finishing ekdum royal hai.",Positive Feedback
+REV-027,Brass & Metalwork,Brass Lamp,"Brass Lamp par kaale spots aur tarnish pehle se hain, metal quality average hai.",Material Quality
+REV-028,Brass & Metalwork,Antique Urli Bowl,"Antique Urli Bowl bahut halka lag raha hai, pure brass jaisa weight nahi hai.",Material Quality
+REV-029,Brass & Metalwork,Engraved Brass Diya,"Antique gold finish dikhaya tha, par Engraved Brass Diya bahut dull brass colour ka hai.",Colour Mismatch
+REV-030,Brass & Metalwork,Engraved Brass Diya,"My name is [NAME_REDACTED], phone [PHONE_REDACTED]. Diwali order Engraved Brass Diya 4 din delay se mila. [ORDER_ID_REDACTED].",Delivery Delay

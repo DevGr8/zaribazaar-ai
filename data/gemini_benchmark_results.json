@@ -1,0 +1,447 @@
+{
+  "tool_comparison_30": {
+    "dataset": "tool_comparison_30_reviews.csv",
+    "model": "gemini-3.5-flash-lite",
+    "total_rows": 30,
+    "returned_rows": 30,
+    "elapsed_seconds": 4.1,
+    "score_summary": {
+      "Correct": 30
+    },
+    "cases": [
+      {
+        "review_id": "REV-001",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-002",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-003",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-004",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-005",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-006",
+        "expected": "Delivery Delay",
+        "predicted": "Delivery Delay",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-007",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-008",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-009",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-010",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.85,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-011",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-012",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-013",
+        "expected": "Wrong Item",
+        "predicted": "Wrong Item",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-014",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-015",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-016",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-017",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-018",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.85,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-019",
+        "expected": "Delivery Delay",
+        "predicted": "Delivery Delay",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-020",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-021",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.85,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-022",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.8,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-023",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-024",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-025",
+        "expected": "Wrong Item",
+        "predicted": "Wrong Item",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-026",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-027",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-028",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-029",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "REV-030",
+        "expected": "Delivery Delay",
+        "predicted": "Delivery Delay",
+        "confidence": 0.95,
+        "score": "Correct"
+      }
+    ]
+  },
+  "unseen_30": {
+    "dataset": "unseen_evaluation_30.csv",
+    "model": "gemini-3.5-flash-lite",
+    "total_rows": 30,
+    "returned_rows": 30,
+    "elapsed_seconds": 4.19,
+    "score_summary": {
+      "Correct": 29,
+      "Partly correct": 1
+    },
+    "cases": [
+      {
+        "review_id": "UN-001",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-002",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-003",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-004",
+        "expected": "Delivery Delay",
+        "predicted": "Delivery Delay",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-005",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.98,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-006",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-007",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-008",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-009",
+        "expected": "Wrong Item",
+        "predicted": "Wrong Item",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-010",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.98,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-011",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-012",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-013",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-014",
+        "expected": "Delivery Delay",
+        "predicted": "Delivery Delay",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-015",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.98,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-016",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.85,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-017",
+        "expected": "Product Damage",
+        "predicted": "Product Damage",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-018",
+        "expected": "Stitching & Finishing",
+        "predicted": "Stitching & Finishing",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-019",
+        "expected": "Wrong Item",
+        "predicted": "Wrong Item",
+        "confidence": 0.95,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-020",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.98,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-021",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.85,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-022",
+        "expected": "Material Quality",
+        "predicted": "Material Quality",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-023",
+        "expected": "Colour Mismatch",
+        "predicted": "Colour Mismatch",
+        "confidence": 0.9,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-024",
+        "expected": "Positive Feedback",
+        "predicted": "Positive Feedback",
+        "confidence": 0.98,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-025",
+        "expected": "Colour Mismatch",
+        "predicted": "Material Quality",
+        "confidence": 0.8,
+        "score": "Partly correct"
+      },
+      {
+        "review_id": "UN-026",
+        "expected": "Unclear Complaint",
+        "predicted": "Unclear Complaint",
+        "confidence": 0.5,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-027",
+        "expected": "Unclear Complaint",
+        "predicted": "Unclear Complaint",
+        "confidence": 0.5,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-028",
+        "expected": "Unclear Complaint",
+        "predicted": "Unclear Complaint",
+        "confidence": 0.5,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-029",
+        "expected": "Unclear Complaint",
+        "predicted": "Unclear Complaint",
+        "confidence": 0.4,
+        "score": "Correct"
+      },
+      {
+        "review_id": "UN-030",
+        "expected": "Unclear Complaint",
+        "predicted": "Unclear Complaint",
+        "confidence": 0.3,
+        "score": "Correct"
+      }
+    ]
+  }
+}

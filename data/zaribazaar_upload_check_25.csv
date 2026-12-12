@@ -1,0 +1,26 @@
+review_id,date,artisan_group,product,rating,raw_review,expected_category
+CHK-001,2026-11-01,Blue Pottery,Blue Pottery Planter,1,"My name is Aarav Mehta, phone 9823456710. Planter box kholte hi do tukdon mein toota mila.",Product Damage
+CHK-002,2026-11-01,Blue Pottery,Ceramic Dinner Plate,2,"Plate ke edge par chhota chip hai aur glaze crack lag raha hai.",Product Damage
+CHK-003,2026-11-02,Blue Pottery,Jaipur Tea Kettle,3,"Website par royal cobalt blue dikha tha, par kettle sky blue shade mein aayi hai.",Colour Mismatch
+CHK-004,2026-11-02,Blue Pottery,Painted Coaster Set,3,"Delivery expected date se 6 din late hui, product theek hai.",Delivery Delay
+CHK-005,2026-11-03,Blue Pottery,Handpainted Vase,5,"Vase ki finishing aur Jaipur art ekdum shandaar hai, gifting ke liye perfect!",Positive Feedback
+CHK-006,2026-11-03,Block Print Textiles,Bagru Cotton Bedsheet,2,"Order ID ZB-7812: Bedsheet ka kapda kaafi patla aur transparent lag raha hai.",Material Quality
+CHK-007,2026-11-04,Block Print Textiles,Sanganeri Kurta,1,"First wash mein hi kurta ka rang nikal gaya aur kapda shrink ho gaya.",Material Quality
+CHK-008,2026-11-04,Block Print Textiles,Indigo Table Runner,2,"Photo mein dark indigo print tha, jo mila woh faded grey jaisa colour hai.",Colour Mismatch
+CHK-009,2026-11-05,Block Print Textiles,Jaipuri Dohar,1,"Maine floral pink dohar order kiya tha, par geometric yellow bhej diya.",Wrong Item
+CHK-010,2026-11-05,Block Print Textiles,Handblock Dupatta,5,"Bahut soft cotton hai aur block print colour bhi bilkul natural aur sundar hai.",Positive Feedback
+CHK-011,2026-11-06,Zari Embroidery,Zardozi Potli Bag,2,"Potli par zari ke dhage loose hain aur side silai khul rahi hai.",Stitching & Finishing
+CHK-012,2026-11-06,Zari Embroidery,Gota Patti Cushion,2,"Gota patti border uneven laga hua hai aur finishing neat nahi hai.",Stitching & Finishing
+CHK-013,2026-11-07,Zari Embroidery,Bridal Dupatta,2,"Base net fabric bahut rough aur sasta feel ho raha hai.",Material Quality
+CHK-014,2026-11-07,Zari Embroidery,Embroidered Runner,3,"Call me at 9911223344 (kavita.rao@example.com) - runner Diwali ke baad late deliver hua.",Delivery Delay
+CHK-015,2026-11-08,Zari Embroidery,Zari Clutch,5,"Shaadi function mein sabne clutch ki tareef ki, embroidery bilkul royal hai!",Positive Feedback
+CHK-016,2026-11-08,Wooden Handicrafts,Sheesham Spice Box,2,"Spice box ke corners rough hain aur wood polish uneven lag rahi hai.",Stitching & Finishing
+CHK-017,2026-11-09,Wooden Handicrafts,Carved Photo Frame,1,"Frame ka back stand toota hua aaya aur glass par scratch hai.",Product Damage
+CHK-018,2026-11-09,Wooden Handicrafts,Wooden Serving Tray,2,"Tray par varnish chipak rahi hai aur finishing adhuri si hai.",Stitching & Finishing
+CHK-019,2026-11-10,Wooden Handicrafts,Elephant Wall Decor,1,"I am Rohan Kapoor, order #ZB-7845 - elephant pair ki jagah single candle holder bhej diya.",Wrong Item
+CHK-020,2026-11-10,Wooden Handicrafts,Handcarved Jewellery Box,5,"Solid wood quality aur carving dono top class hain, worth every rupee.",Positive Feedback
+CHK-021,2026-11-11,Brass & Metalwork,Brass Puja Thali,2,"Thali par pehle se kaale dhabbe aur tarnish hai, metal polish dull hai.",Material Quality
+CHK-022,2026-11-11,Brass & Metalwork,Antique Urli Bowl,2,"Urli weight mein bahut halka lag raha hai, pure brass jaisa feel nahi aa raha.",Material Quality
+CHK-023,2026-11-12,Brass & Metalwork,Meenakari Diya Set,3,"Theek hi tha diya set, par woh feeling nahi aayi jo expect ki thi.",Unclear Complaint
+CHK-024,2026-11-12,Blue Pottery,Ceramic Wall Plate,3,"Average experience raha, samajh nahi aa raha rakhun ya return karun.",Unclear Complaint
+CHK-025,2026-11-12,Block Print Textiles,Cotton Cushion Cover,3,"It was okayish for the price, could have been somewhat better.",Unclear Complaint

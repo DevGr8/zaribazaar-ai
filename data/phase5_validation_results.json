@@ -1,0 +1,612 @@
+{
+  "engine": "inception:mercury-3",
+  "pii_rows_in_110_dataset": 22,
+  "total_reviews_checked": 55,
+  "recount_runtime_seconds": 23.46,
+  "audit_runtime_seconds": 12.58,
+  "pipeline_runtime_ms": 12580.0,
+  "recount_verification": [
+    {
+      "category": "Product Damage",
+      "ai_count": 10,
+      "formula_count": 10,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Material Quality",
+      "ai_count": 11,
+      "formula_count": 11,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Colour Mismatch",
+      "ai_count": 7,
+      "formula_count": 7,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Stitching & Finishing",
+      "ai_count": 7,
+      "formula_count": 7,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Delivery Delay",
+      "ai_count": 5,
+      "formula_count": 5,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Wrong Item",
+      "ai_count": 3,
+      "formula_count": 3,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Positive Feedback",
+      "ai_count": 7,
+      "formula_count": 7,
+      "difference": 0,
+      "status": "Verified Match"
+    },
+    {
+      "category": "Unclear Complaint",
+      "ai_count": 5,
+      "formula_count": 5,
+      "difference": 0,
+      "status": "Verified Match"
+    }
+  ],
+  "artisan_rankings": [
+    {
+      "artisan_group": "Blue Pottery",
+      "total_reviews": 15,
+      "total_complaints": 13,
+      "top_complaint": "Product Damage",
+      "top_complaint_count": 8,
+      "breakdown": [
+        {
+          "category": "Product Damage",
+          "count": 8
+        },
+        {
+          "category": "Colour Mismatch",
+          "count": 2
+        },
+        {
+          "category": "Delivery Delay",
+          "count": 2
+        },
+        {
+          "category": "Unclear Complaint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "artisan_group": "Block Print Textiles",
+      "total_reviews": 15,
+      "total_complaints": 13,
+      "top_complaint": "Material Quality",
+      "top_complaint_count": 6,
+      "breakdown": [
+        {
+          "category": "Material Quality",
+          "count": 6
+        },
+        {
+          "category": "Colour Mismatch",
+          "count": 4
+        },
+        {
+          "category": "Wrong Item",
+          "count": 2
+        },
+        {
+          "category": "Unclear Complaint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "artisan_group": "Zari Embroidery",
+      "total_reviews": 12,
+      "total_complaints": 11,
+      "top_complaint": "Stitching & Finishing",
+      "top_complaint_count": 6,
+      "breakdown": [
+        {
+          "category": "Stitching & Finishing",
+          "count": 6
+        },
+        {
+          "category": "Material Quality",
+          "count": 2
+        },
+        {
+          "category": "Delivery Delay",
+          "count": 2
+        },
+        {
+          "category": "Unclear Complaint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "artisan_group": "Wooden Handicrafts",
+      "total_reviews": 7,
+      "total_complaints": 6,
+      "top_complaint": "Product Damage",
+      "top_complaint_count": 2,
+      "breakdown": [
+        {
+          "category": "Product Damage",
+          "count": 2
+        },
+        {
+          "category": "Material Quality",
+          "count": 1
+        },
+        {
+          "category": "Stitching & Finishing",
+          "count": 1
+        },
+        {
+          "category": "Wrong Item",
+          "count": 1
+        },
+        {
+          "category": "Unclear Complaint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "artisan_group": "Brass & Metalwork",
+      "total_reviews": 6,
+      "total_complaints": 5,
+      "top_complaint": "Material Quality",
+      "top_complaint_count": 2,
+      "breakdown": [
+        {
+          "category": "Material Quality",
+          "count": 2
+        },
+        {
+          "category": "Colour Mismatch",
+          "count": 1
+        },
+        {
+          "category": "Delivery Delay",
+          "count": 1
+        },
+        {
+          "category": "Unclear Complaint",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "audit_summary": {
+    "Correct": 28,
+    "Wrong": 1,
+    "Partly correct": 1
+  },
+  "audit_total": 30,
+  "audit_cases": [
+    {
+      "review_id": "UN-001",
+      "cleaned_text": "[NAME_REDACTED] bhai ne [PHONE_REDACTED] par call karke bataya ki planter neeche se toot gaya.",
+      "pii_detected": true,
+      "gate1_passed": true,
+      "expected_category": "Product Damage",
+      "predicted_category": "Product Damage",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-002",
+      "cleaned_text": "Pump loose hai aur ceramic body par hairline crack dikh raha hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Product Damage",
+      "predicted_category": "Product Damage",
+      "confidence": 0.92,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-003",
+      "cleaned_text": "Photo mein deep cobalt tha par actual mein pale sky shade aaya hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Colour Mismatch",
+      "predicted_category": "Colour Mismatch",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-004",
+      "cleaned_text": "Courier ek hafta late pahuncha, baaki bowls safe hain.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Delivery Delay",
+      "predicted_category": "Delivery Delay",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-005",
+      "cleaned_text": "Living room mein lamp bahut classy lag raha hai, packaging bhi solid thi.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Positive Feedback",
+      "predicted_category": "Positive Feedback",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-006",
+      "cleaned_text": "Pehli dhulai mein neela rang chhoot gaya aur kapda sukad gaya.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Material Quality",
+      "predicted_category": "Material Quality",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-007",
+      "cleaned_text": "Kapda itna patla hai ki aar-paar dikhta hai, daily wear layak nahi.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Material Quality",
+      "predicted_category": "Material Quality",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-008",
+      "cleaned_text": "Mustard yellow mangaaya tha par greenish tint mein bhej diya.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Colour Mismatch",
+      "predicted_category": "Colour Mismatch",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-009",
+      "cleaned_text": "Double bed quilt order kiya tha lekin single bed size bhej diya.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Wrong Item",
+      "predicted_category": "Wrong Item",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-010",
+      "cleaned_text": "Skin friendly soft cotton hai aur block print ekdum crisp hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Positive Feedback",
+      "predicted_category": "Positive Feedback",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-011",
+      "cleaned_text": "Clasp ke paas zari ka taar nikla hua hai aur lining silai khuli hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Stitching & Finishing",
+      "predicted_category": "Stitching & Finishing",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-012",
+      "cleaned_text": "Border par gota patti tedhi lagi hai, kaam jaldbazi mein lagta hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Stitching & Finishing",
+      "predicted_category": "Stitching & Finishing",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-013",
+      "cleaned_text": "Cloth base bahut rough hai aur smell aa rahi hai fabric se.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Material Quality",
+      "predicted_category": "Material Quality",
+      "confidence": 0.85,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-014",
+      "cleaned_text": "Shaadi ke baad deliver hui potli, 5 din delay ho gaya.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Delivery Delay",
+      "predicted_category": "Delivery Delay",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-015",
+      "cleaned_text": "Wall par lagane ke baad sab pooch rahe hain kahan se liya, superb craft!",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Positive Feedback",
+      "predicted_category": "Positive Feedback",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-016",
+      "cleaned_text": "Dhakkan tight band nahi hota aur wood polish mein daane lag rahe hain.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Stitching & Finishing",
+      "predicted_category": "Material Quality",
+      "confidence": 0.85,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Wrong"
+    },
+    {
+      "review_id": "UN-017",
+      "cleaned_text": "Frame ka ek corner khul gaya aur glass beech se crack hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Product Damage",
+      "predicted_category": "Product Damage",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-018",
+      "cleaned_text": "Sandpaper theek se nahi mara, haath mein khurdura lagta hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Stitching & Finishing",
+      "predicted_category": "Stitching & Finishing",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-019",
+      "cleaned_text": "Owl design bookends ke badle plain elephant statue aa gaya.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Wrong Item",
+      "predicted_category": "Wrong Item",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-020",
+      "cleaned_text": "Meenakari inlay aur sheesham finish dono lajawab hain.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Positive Feedback",
+      "predicted_category": "Positive Feedback",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-021",
+      "cleaned_text": "Thali par pehle se kaale dhabbe pade hain jaise purana stock ho.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Material Quality",
+      "predicted_category": "Material Quality",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-022",
+      "cleaned_text": "Weight bahut kam hai, lagta hai patli sheet ka brass hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Material Quality",
+      "predicted_category": "Material Quality",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-023",
+      "cleaned_text": "Finish thoda dark matte hai jabki photo shiny gold dikhati hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Colour Mismatch",
+      "predicted_category": "Colour Mismatch",
+      "confidence": 0.95,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-024",
+      "cleaned_text": "Diwali par sabko diya set pasand aaya, ekdum heavy brass hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Positive Feedback",
+      "predicted_category": "Positive Feedback",
+      "confidence": 0.9,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-025",
+      "cleaned_text": "Mug chhota hai aur thoda ajeeb taste lagta hai chai mein, colour bhi dull hai.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Colour Mismatch",
+      "predicted_category": "Material Quality",
+      "confidence": 0.8,
+      "needs_human_review": false,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Partly correct"
+    },
+    {
+      "review_id": "UN-026",
+      "cleaned_text": "Theek hi hai, par jo ummeed thi woh baat nahi bani.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Unclear Complaint",
+      "predicted_category": "Unclear Complaint",
+      "confidence": 0.5,
+      "needs_human_review": true,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-027",
+      "cleaned_text": "Gift dene layak hai ya nahi samajh nahi aa raha, mixed sa laga.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Unclear Complaint",
+      "predicted_category": "Unclear Complaint",
+      "confidence": 0.55,
+      "needs_human_review": true,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-028",
+      "cleaned_text": "Price ke hisaab se thoda so-so laga, kuch khaas nahi.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Unclear Complaint",
+      "predicted_category": "Unclear Complaint",
+      "confidence": 0.4,
+      "needs_human_review": true,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-029",
+      "cleaned_text": "Okayish, could be better.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Unclear Complaint",
+      "predicted_category": "Unclear Complaint",
+      "confidence": 0.3,
+      "needs_human_review": true,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    },
+    {
+      "review_id": "UN-030",
+      "cleaned_text": "Hmm not sure about this one, friend ne bola dekh lena.",
+      "pii_detected": false,
+      "gate1_passed": true,
+      "expected_category": "Unclear Complaint",
+      "predicted_category": "Unclear Complaint",
+      "confidence": 0.3,
+      "needs_human_review": true,
+      "engine_source": "inception:mercury-3",
+      "audit_score": "Correct"
+    }
+  ],
+  "reliability_runs": [
+    {
+      "review_id": "UN-001",
+      "cleaned_text": "[NAME_REDACTED] bhai ne [PHONE_REDACTED] par call karke bataya ki planter neeche se toot gaya.",
+      "runs": 10,
+      "unique_categories": 1,
+      "consistency_pct": 100.0,
+      "confidence_min": 0.85,
+      "confidence_max": 0.95,
+      "sample_output": {
+        "category": "Product Damage",
+        "confidence": 0.95,
+        "needs_human_review": false,
+        "engine_source": "inception:mercury-3"
+      }
+    },
+    {
+      "review_id": "UN-006",
+      "cleaned_text": "Pehli dhulai mein neela rang chhoot gaya aur kapda sukad gaya.",
+      "runs": 10,
+      "unique_categories": 1,
+      "consistency_pct": 100.0,
+      "confidence_min": 0.85,
+      "confidence_max": 0.9,
+      "sample_output": {
+        "category": "Material Quality",
+        "confidence": 0.9,
+        "needs_human_review": false,
+        "engine_source": "inception:mercury-3"
+      }
+    },
+    {
+      "review_id": "UN-026",
+      "cleaned_text": "Theek hi hai, par jo ummeed thi woh baat nahi bani.",
+      "runs": 10,
+      "unique_categories": 1,
+      "consistency_pct": 100.0,
+      "confidence_min": 0.3,
+      "confidence_max": 0.5,
+      "sample_output": {
+        "category": "Unclear Complaint",
+        "confidence": 0.4,
+        "needs_human_review": true,
+        "engine_source": "inception:mercury-3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+review_id,date,artisan_group,product,rating,raw_review,expected_category
+REV-001,2026-10-02,Blue Pottery,Jaipur Tea Mug,1,"Maine Jaipur Tea Mug order kiya tha, par box kholte hi corner toot kar aaya.",Product Damage
+REV-002,2026-10-03,Blue Pottery,Jaipur Tea Mug,2,"Jaipur Tea Mug bahut sundar tha design mein, lekin side mein crack hai.",Product Damage
+REV-003,2026-10-04,Blue Pottery,Painted Serving Bowl,1,"Received damaged Painted Serving Bowl, packing bilkul weak thi.",Product Damage
+REV-004,2026-10-05,Blue Pottery,Painted Serving Bowl,2,"Ek piece chipped nikla Painted Serving Bowl set mein, very disappointed.",Product Damage
+REV-005,2026-10-06,Blue Pottery,Jaipur Tea Mug,3,"Hi I am Neha Agarwal, regarding order #ZB-4105 - Jaipur Tea Mug ka blue shade photo se kaafi light aaya hai.",Colour Mismatch
+REV-006,2026-10-07,Blue Pottery,Blue Pottery Vase,3,"Delivery 5 din late hui Blue Pottery Vase ki, packaging ok thi.",Delivery Delay
+REV-007,2026-10-08,Blue Pottery,Jaipur Tea Mug,5,"Bahut hi khoobsurat Jaipur Tea Mug hai, Jaipur craft ekdum authentic laga!",Positive Feedback
+REV-008,2026-10-09,Block Print Textiles,Sanganeri Bedsheet,2,"Sanganeri Bedsheet ka kapda bahut patla aur low quality hai, price ke hisaab se worth nahi.",Material Quality
+REV-009,2026-10-10,Block Print Textiles,Sanganeri Bedsheet,1,"Pehli wash mein hi Sanganeri Bedsheet ka rang nikal gaya, fabric quality poor hai.",Material Quality
+REV-010,2026-10-11,Block Print Textiles,Bagru Cotton Kurta,2,Order ID ZB-4110: Cotton stiff aur rough feel ho raha hai Bagru Cotton Kurta mein. Call me at 9876543010 (vikram.singh@example.com).,Material Quality
+REV-011,2026-10-12,Block Print Textiles,Handblock Dupatta,2,"Photo mein bright maroon tha, par Handblock Dupatta dull brown shade mein aaya.",Colour Mismatch
+REV-012,2026-10-13,Block Print Textiles,Sanganeri Bedsheet,3,Sanganeri Bedsheet ka print colour website picture se match nahi karta.,Colour Mismatch
+REV-013,2026-10-14,Block Print Textiles,Handblock Dupatta,1,"Maine indigo Handblock Dupatta order kiya tha, par floral green bhej diya.",Wrong Item
+REV-014,2026-10-15,Block Print Textiles,Sanganeri Bedsheet,5,Sanganeri Bedsheet ka block print aur kapda dono awesome hain!,Positive Feedback
+REV-015,2026-10-16,Zari Embroidery,Embroidered Cushion Cover,2,"My name is Sneha Kulkarni, phone 9876543015. Embroidered Cushion Cover par zari ka kaam loose hai, dhage nikal rahe hain. Order ZB-4115.",Stitching & Finishing
+REV-016,2026-10-17,Zari Embroidery,Embroidered Cushion Cover,2,"Finishing achhi nahi hai Embroidered Cushion Cover ki, side silai khul rahi hai.",Stitching & Finishing
+REV-017,2026-10-18,Zari Embroidery,Gota Patti Stole,1,Sequins aur gota work aadha ukhda hua mila Gota Patti Stole par.,Stitching & Finishing
+REV-018,2026-10-19,Zari Embroidery,Embroidered Cushion Cover,2,Base fabric thoda sasta lag raha hai Embroidered Cushion Cover ka.,Material Quality
+REV-019,2026-10-20,Zari Embroidery,Gota Patti Stole,3,"Festival ke liye Gota Patti Stole mangwaya tha, delivery bahut late aayi.",Delivery Delay
+REV-020,2026-10-21,Zari Embroidery,Zari Bridal Clutch,5,"Hi I am Amitabh Joshi, regarding order #ZB-4120 - Shaadi gift ke liye Zari Bridal Clutch liya tha, zari work sabko bahut pasand aaya.",Positive Feedback
+REV-021,2026-10-22,Wooden Handicrafts,Carved Jewellery Box,2,Carved Jewellery Box ki polish rough hai aur corners par splinters feel ho rahe hain.,Stitching & Finishing
+REV-022,2026-10-23,Wooden Handicrafts,Sheesham Spice Rack,3,Carving theek hai par Sheesham Spice Rack par varnish uneven laga hai.,Stitching & Finishing
+REV-023,2026-10-24,Wooden Handicrafts,Sheesham Spice Rack,1,Sheesham Spice Rack ka lid hinge toota hua aaya hai.,Product Damage
+REV-024,2026-10-25,Wooden Handicrafts,Handcarved Tray,2,Deep scratch hai Handcarved Tray ke top surface par.,Product Damage
+REV-025,2026-10-26,Wooden Handicrafts,Handcarved Tray,1,Order ID ZB-4125: Small size bhej diya jabki maine large Handcarved Tray select kiya tha. Call me at 9876543025 (priya.verma@example.com).,Wrong Item
+REV-026,2026-10-27,Wooden Handicrafts,Wooden Elephant Decor,5,"Solid sheesham wood Wooden Elephant Decor, finishing ekdum royal hai.",Positive Feedback
+REV-027,2026-10-28,Brass & Metalwork,Brass Lamp,2,"Brass Lamp par kaale spots aur tarnish pehle se hain, metal quality average hai.",Material Quality
+REV-028,2026-10-29,Brass & Metalwork,Antique Urli Bowl,2,"Antique Urli Bowl bahut halka lag raha hai, pure brass jaisa weight nahi hai.",Material Quality
+REV-029,2026-10-30,Brass & Metalwork,Engraved Brass Diya,3,"Antique gold finish dikhaya tha, par Engraved Brass Diya bahut dull brass colour ka hai.",Colour Mismatch
+REV-030,2026-10-31,Brass & Metalwork,Engraved Brass Diya,3,"My name is Rahul Sharma, phone 9876543030. Diwali order Engraved Brass Diya 4 din delay se mila. Order ZB-4130.",Delivery Delay
+REV-031,2026-11-01,Brass & Metalwork,Engraved Brass Diya,5,"Bahut heavy aur classy Engraved Brass Diya mila, puja room mein shine kar raha hai.",Positive Feedback
+REV-032,2026-11-02,Blue Pottery,Painted Serving Bowl,3,"Theek hi tha Painted Serving Bowl, par jo expect kiya tha waisa feel nahi aaya.",Unclear Complaint
+REV-033,2026-11-03,Block Print Textiles,Handblock Dupatta,3,"Samajh nahi aa raha Handblock Dupatta rakhun ya return karun, average experience.",Unclear Complaint
+REV-034,2026-11-04,Zari Embroidery,Zari Bridal Clutch,3,"Okayish product hai, thoda better ho sakta tha.",Unclear Complaint
+REV-035,2026-11-05,Wooden Handicrafts,Carved Jewellery Box,3,"Hi I am Neha Agarwal, regarding order #ZB-4135 - It was not what I expected for the price.",Unclear Complaint
+REV-036,2026-11-06,Brass & Metalwork,Antique Urli Bowl,3,"Mixed feelings hain Antique Urli Bowl ko lekar, gift ke liye unsure hoon.",Unclear Complaint
+REV-037,2026-11-07,Blue Pottery,Blue Pottery Vase,1,"Maine Blue Pottery Vase order kiya tha, par box kholte hi corner toot kar aaya.",Product Damage
+REV-038,2026-11-08,Blue Pottery,Jaipur Tea Mug,2,"Jaipur Tea Mug bahut sundar tha design mein, lekin side mein crack hai.",Product Damage
+REV-039,2026-11-09,Blue Pottery,Jaipur Tea Mug,1,"Received damaged Jaipur Tea Mug, packing bilkul weak thi.",Product Damage
+REV-040,2026-11-10,Blue Pottery,Blue Pottery Vase,2,"Order ID ZB-4140: Ek piece chipped nikla Blue Pottery Vase set mein, very disappointed. Call me at 9876543040 (vikram.singh@example.com).",Product Damage
+REV-041,2026-11-11,Blue Pottery,Painted Serving Bowl,3,Painted Serving Bowl ka blue shade photo se kaafi light aaya hai.,Colour Mismatch
+REV-042,2026-11-12,Blue Pottery,Blue Pottery Vase,3,"Delivery 5 din late hui Blue Pottery Vase ki, packaging ok thi.",Delivery Delay
+REV-043,2026-11-13,Blue Pottery,Painted Serving Bowl,5,"Bahut hi khoobsurat Painted Serving Bowl hai, Jaipur craft ekdum authentic laga!",Positive Feedback
+REV-044,2026-11-14,Block Print Textiles,Sanganeri Bedsheet,2,"Sanganeri Bedsheet ka kapda bahut patla aur low quality hai, price ke hisaab se worth nahi.",Material Quality
+REV-045,2026-10-01,Block Print Textiles,Handblock Dupatta,1,"My name is Sneha Kulkarni, phone 9876543045. Pehli wash mein hi Handblock Dupatta ka rang nikal gaya, fabric quality poor hai. Order ZB-4145.",Material Quality
+REV-046,2026-10-02,Block Print Textiles,Printed Table Cover,2,Cotton stiff aur rough feel ho raha hai Printed Table Cover mein.,Material Quality
+REV-047,2026-10-03,Block Print Textiles,Sanganeri Bedsheet,2,"Photo mein bright maroon tha, par Sanganeri Bedsheet dull brown shade mein aaya.",Colour Mismatch
+REV-048,2026-10-04,Block Print Textiles,Handblock Dupatta,3,Handblock Dupatta ka print colour website picture se match nahi karta.,Colour Mismatch
+REV-049,2026-10-05,Block Print Textiles,Sanganeri Bedsheet,1,"Maine indigo Sanganeri Bedsheet order kiya tha, par floral green bhej diya.",Wrong Item
+REV-050,2026-10-06,Block Print Textiles,Bagru Cotton Kurta,5,"Hi I am Amitabh Joshi, regarding order #ZB-4150 - Bagru Cotton Kurta ka block print aur kapda dono awesome hain!",Positive Feedback
+REV-051,2026-10-07,Zari Embroidery,Embroidered Cushion Cover,2,"Embroidered Cushion Cover par zari ka kaam loose hai, dhage nikal rahe hain.",Stitching & Finishing
+REV-052,2026-10-08,Zari Embroidery,Zardozi Wall Hanging,2,"Finishing achhi nahi hai Zardozi Wall Hanging ki, side silai khul rahi hai.",Stitching & Finishing
+REV-053,2026-10-09,Zari Embroidery,Zardozi Wall Hanging,1,Sequins aur gota work aadha ukhda hua mila Zardozi Wall Hanging par.,Stitching & Finishing
+REV-054,2026-10-10,Zari Embroidery,Embroidered Cushion Cover,2,Base fabric thoda sasta lag raha hai Embroidered Cushion Cover ka.,Material Quality
+REV-055,2026-10-11,Zari Embroidery,Zari Bridal Clutch,3,"Order ID ZB-4155: Festival ke liye Zari Bridal Clutch mangwaya tha, delivery bahut late aayi. Call me at 9876543055 (priya.verma@example.com).",Delivery Delay
+REV-056,2026-10-12,Zari Embroidery,Gota Patti Stole,5,"Shaadi gift ke liye Gota Patti Stole liya tha, zari work sabko bahut pasand aaya.",Positive Feedback
+REV-057,2026-10-13,Wooden Handicrafts,Sheesham Spice Rack,2,Sheesham Spice Rack ki polish rough hai aur corners par splinters feel ho rahe hain.,Stitching & Finishing
+REV-058,2026-10-14,Wooden Handicrafts,Handcarved Tray,3,Carving theek hai par Handcarved Tray par varnish uneven laga hai.,Stitching & Finishing
+REV-059,2026-10-15,Wooden Handicrafts,Wooden Elephant Decor,1,Wooden Elephant Decor ka lid hinge toota hua aaya hai.,Product Damage
+REV-060,2026-10-16,Wooden Handicrafts,Sheesham Spice Rack,2,"My name is Rahul Sharma, phone 9876543060. Deep scratch hai Sheesham Spice Rack ke top surface par. Order ZB-4160.",Product Damage
+REV-061,2026-10-17,Wooden Handicrafts,Wooden Elephant Decor,1,Small size bhej diya jabki maine large Wooden Elephant Decor select kiya tha.,Wrong Item
+REV-062,2026-10-18,Wooden Handicrafts,Handcarved Tray,5,"Solid sheesham wood Handcarved Tray, finishing ekdum royal hai.",Positive Feedback
+REV-063,2026-10-19,Brass & Metalwork,Engraved Brass Diya,2,"Engraved Brass Diya par kaale spots aur tarnish pehle se hain, metal quality average hai.",Material Quality
+REV-064,2026-10-20,Brass & Metalwork,Brass Lamp,2,"Brass Lamp bahut halka lag raha hai, pure brass jaisa weight nahi hai.",Material Quality
+REV-065,2026-10-21,Brass & Metalwork,Antique Urli Bowl,3,"Hi I am Neha Agarwal, regarding order #ZB-4165 - Antique gold finish dikhaya tha, par Antique Urli Bowl bahut dull brass colour ka hai.",Colour Mismatch
+REV-066,2026-10-22,Brass & Metalwork,Meenakari Puja Thali,3,Diwali order Meenakari Puja Thali 4 din delay se mila.,Delivery Delay
+REV-067,2026-10-23,Brass & Metalwork,Antique Urli Bowl,5,"Bahut heavy aur classy Antique Urli Bowl mila, puja room mein shine kar raha hai.",Positive Feedback
+REV-068,2026-10-24,Blue Pottery,Ceramic Coaster Set,3,"Theek hi tha Ceramic Coaster Set, par jo expect kiya tha waisa feel nahi aaya.",Unclear Complaint
+REV-069,2026-10-25,Block Print Textiles,Handblock Dupatta,3,"Samajh nahi aa raha Handblock Dupatta rakhun ya return karun, average experience.",Unclear Complaint
+REV-070,2026-10-26,Zari Embroidery,Zari Bridal Clutch,3,"Order ID ZB-4170: Okayish product hai, thoda better ho sakta tha. Call me at 9876543070 (vikram.singh@example.com).",Unclear Complaint
+REV-071,2026-10-27,Wooden Handicrafts,Handcarved Tray,3,It was not what I expected for the price.,Unclear Complaint
+REV-072,2026-10-28,Brass & Metalwork,Antique Urli Bowl,3,"Mixed feelings hain Antique Urli Bowl ko lekar, gift ke liye unsure hoon.",Unclear Complaint
+REV-073,2026-10-29,Blue Pottery,Blue Pottery Vase,1,"Maine Blue Pottery Vase order kiya tha, par box kholte hi corner toot kar aaya.",Product Damage
+REV-074,2026-10-30,Blue Pottery,Blue Pottery Vase,2,"Blue Pottery Vase bahut sundar tha design mein, lekin side mein crack hai.",Product Damage
+REV-075,2026-10-31,Blue Pottery,Jaipur Tea Mug,1,"My name is Sneha Kulkarni, phone 9876543075. Received damaged Jaipur Tea Mug, packing bilkul weak thi. Order ZB-4175.",Product Damage
+REV-076,2026-11-01,Block Print Textiles,Bagru Cotton Kurta,2,Bagru Cotton Kurta ka fabric dhone ke baad shrink ho gaya aur colour fade hua.,Material Quality
+REV-077,2026-11-02,Blue Pottery,Jaipur Tea Mug,3,Jaipur Tea Mug ka blue shade photo se kaafi light aaya hai.,Colour Mismatch
+REV-078,2026-11-03,Wooden Handicrafts,Wooden Elephant Decor,2,Wooden Elephant Decor par polish rough hai aur finishing adhuri lagti hai.,Stitching & Finishing
+REV-079,2026-11-04,Blue Pottery,Painted Serving Bowl,5,"Bahut hi khoobsurat Painted Serving Bowl hai, Jaipur craft ekdum authentic laga!",Positive Feedback
+REV-080,2026-11-05,Blue Pottery,Blue Pottery Vase,1,"Hi I am Amitabh Joshi, regarding order #ZB-4180 - Courier box intact tha par andar Blue Pottery Vase cracked nikla.",Product Damage
+REV-081,2026-11-06,Block Print Textiles,Printed Table Cover,1,"Pehli wash mein hi Printed Table Cover ka rang nikal gaya, fabric quality poor hai.",Material Quality
+REV-082,2026-11-07,Zari Embroidery,Zari Bridal Clutch,2,Zari Bridal Clutch ki embroidery border se loose ho rahi hai.,Stitching & Finishing
+REV-083,2026-11-08,Block Print Textiles,Bagru Cotton Kurta,2,"Photo mein bright maroon tha, par Bagru Cotton Kurta dull brown shade mein aaya.",Colour Mismatch
+REV-084,2026-11-09,Brass & Metalwork,Meenakari Puja Thali,2,Meenakari Puja Thali par spots hain aur shine bilkul nahi hai.,Material Quality
+REV-085,2026-11-10,Block Print Textiles,Sanganeri Bedsheet,1,"Order ID ZB-4185: Maine indigo Sanganeri Bedsheet order kiya tha, par floral green bhej diya. Call me at 9876543085 (priya.verma@example.com).",Wrong Item
+REV-086,2026-11-11,Block Print Textiles,Printed Table Cover,2,Printed Table Cover ka fabric dhone ke baad shrink ho gaya aur colour fade hua.,Material Quality
+REV-087,2026-11-12,Zari Embroidery,Zardozi Wall Hanging,2,"Zardozi Wall Hanging par zari ka kaam loose hai, dhage nikal rahe hain.",Stitching & Finishing
+REV-088,2026-11-13,Wooden Handicrafts,Carved Jewellery Box,2,Carved Jewellery Box par polish rough hai aur finishing adhuri lagti hai.,Stitching & Finishing
+REV-089,2026-11-14,Zari Embroidery,Zari Bridal Clutch,1,Sequins aur gota work aadha ukhda hua mila Zari Bridal Clutch par.,Stitching & Finishing
+REV-090,2026-10-01,Blue Pottery,Jaipur Tea Mug,1,"My name is Rahul Sharma, phone 9876543090. Courier box intact tha par andar Jaipur Tea Mug cracked nikla. Order ZB-4190.",Product Damage
+REV-091,2026-10-02,Zari Embroidery,Gota Patti Stole,3,"Festival ke liye Gota Patti Stole mangwaya tha, delivery bahut late aayi.",Delivery Delay
+REV-092,2026-10-03,Zari Embroidery,Zardozi Wall Hanging,2,Zardozi Wall Hanging ki embroidery border se loose ho rahi hai.,Stitching & Finishing
+REV-093,2026-10-04,Wooden Handicrafts,Sheesham Spice Rack,2,Sheesham Spice Rack ki polish rough hai aur corners par splinters feel ho rahe hain.,Stitching & Finishing
+REV-094,2026-10-05,Brass & Metalwork,Antique Urli Bowl,2,Antique Urli Bowl par spots hain aur shine bilkul nahi hai.,Material Quality
+REV-095,2026-10-06,Wooden Handicrafts,Handcarved Tray,1,"Hi I am Neha Agarwal, regarding order #ZB-4195 - Handcarved Tray ka lid hinge toota hua aaya hai.",Product Damage
+REV-096,2026-10-07,Block Print Textiles,Handblock Dupatta,2,Handblock Dupatta ka fabric dhone ke baad shrink ho gaya aur colour fade hua.,Material Quality
+REV-097,2026-10-08,Wooden Handicrafts,Sheesham Spice Rack,1,Small size bhej diya jabki maine large Sheesham Spice Rack select kiya tha.,Wrong Item
+REV-098,2026-10-09,Wooden Handicrafts,Wooden Elephant Decor,2,Wooden Elephant Decor par polish rough hai aur finishing adhuri lagti hai.,Stitching & Finishing
+REV-099,2026-10-10,Brass & Metalwork,Meenakari Puja Thali,2,"Meenakari Puja Thali par kaale spots aur tarnish pehle se hain, metal quality average hai.",Material Quality
+REV-100,2026-10-11,Blue Pottery,Blue Pottery Vase,1,Order ID ZB-4200: Courier box intact tha par andar Blue Pottery Vase cracked nikla. Call me at 9876543100 (vikram.singh@example.com).,Product Damage
+REV-101,2026-10-12,Brass & Metalwork,Brass Lamp,3,"Antique gold finish dikhaya tha, par Brass Lamp bahut dull brass colour ka hai.",Colour Mismatch
+REV-102,2026-10-13,Zari Embroidery,Gota Patti Stole,2,Gota Patti Stole ki embroidery border se loose ho rahi hai.,Stitching & Finishing
+REV-103,2026-10-14,Brass & Metalwork,Antique Urli Bowl,5,"Bahut heavy aur classy Antique Urli Bowl mila, puja room mein shine kar raha hai.",Positive Feedback
+REV-104,2026-10-15,Brass & Metalwork,Brass Lamp,2,Brass Lamp par spots hain aur shine bilkul nahi hai.,Material Quality
+REV-105,2026-10-16,Block Print Textiles,Printed Table Cover,3,"My name is Sneha Kulkarni, phone 9876543105. Samajh nahi aa raha Printed Table Cover rakhun ya return karun, average experience. Order ZB-4205.",Unclear Complaint
+REV-106,2026-10-17,Block Print Textiles,Sanganeri Bedsheet,2,Sanganeri Bedsheet ka fabric dhone ke baad shrink ho gaya aur colour fade hua.,Material Quality
+REV-107,2026-10-18,Wooden Handicrafts,Wooden Elephant Decor,3,It was not what I expected for the price.,Unclear Complaint
+REV-108,2026-10-19,Wooden Handicrafts,Handcarved Tray,2,Handcarved Tray par polish rough hai aur finishing adhuri lagti hai.,Stitching & Finishing
+REV-109,2026-10-20,Blue Pottery,Blue Pottery Vase,1,"Maine Blue Pottery Vase order kiya tha, par box kholte hi corner toot kar aaya.",Product Damage
+REV-110,2026-10-21,Blue Pottery,Jaipur Tea Mug,1,"Hi I am Amitabh Joshi, regarding order #ZB-4210 - Courier box intact tha par andar Jaipur Tea Mug cracked nikla.",Product Damage

@@ -1,0 +1,31 @@
+review_id,date,artisan_group,product,rating,raw_review,expected_category
+UN-001,2026-11-15,Blue Pottery,Blue Pottery Planter,1,"Rahul bhai ne 98765 43210 par call karke bataya ki planter neeche se toot gaya.",Product Damage
+UN-002,2026-11-15,Blue Pottery,Ceramic Soap Dispenser,2,"Pump loose hai aur ceramic body par hairline crack dikh raha hai.",Product Damage
+UN-003,2026-11-16,Blue Pottery,Jaipur Tea Kettle,3,"Photo mein deep cobalt tha par actual mein pale sky shade aaya hai.",Colour Mismatch
+UN-004,2026-11-16,Blue Pottery,Painted Bowl Set,3,"Courier ek hafta late pahuncha, baaki bowls safe hain.",Delivery Delay
+UN-005,2026-11-17,Blue Pottery,Blue Pottery Lamp,5,"Living room mein lamp bahut classy lag raha hai, packaging bhi solid thi.",Positive Feedback
+UN-006,2026-11-17,Block Print Textiles,Bagru Cotton Bedsheet,2,"Pehli dhulai mein neela rang chhoot gaya aur kapda sukad gaya.",Material Quality
+UN-007,2026-11-18,Block Print Textiles,Sanganeri Shirt,2,"Kapda itna patla hai ki aar-paar dikhta hai, daily wear layak nahi.",Material Quality
+UN-008,2026-11-18,Block Print Textiles,Handblock Cushion Cover,3,"Mustard yellow mangaaya tha par greenish tint mein bhej diya.",Colour Mismatch
+UN-009,2026-11-19,Block Print Textiles,Jaipuri Quilt,1,"Double bed quilt order kiya tha lekin single bed size bhej diya.",Wrong Item
+UN-010,2026-11-19,Block Print Textiles,Cotton Stole,5,"Skin friendly soft cotton hai aur block print ekdum crisp hai.",Positive Feedback
+UN-011,2026-11-20,Zari Embroidery,Zardozi Clutch,2,"Clasp ke paas zari ka taar nikla hua hai aur lining silai khuli hai.",Stitching & Finishing
+UN-012,2026-11-20,Zari Embroidery,Gota Patti Dupatta,2,"Border par gota patti tedhi lagi hai, kaam jaldbazi mein lagta hai.",Stitching & Finishing
+UN-013,2026-11-21,Zari Embroidery,Embroidered Runner,2,"Cloth base bahut rough hai aur smell aa rahi hai fabric se.",Material Quality
+UN-014,2026-11-21,Zari Embroidery,Bridal Potli,3,"Shaadi ke baad deliver hui potli, 5 din delay ho gaya.",Delivery Delay
+UN-015,2026-11-22,Zari Embroidery,Zari Wall Art,5,"Wall par lagane ke baad sab pooch rahe hain kahan se liya, superb craft!",Positive Feedback
+UN-016,2026-11-22,Wooden Handicrafts,Sheesham Spice Box,2,"Dhakkan tight band nahi hota aur wood polish mein daane lag rahe hain.",Stitching & Finishing
+UN-017,2026-11-23,Wooden Handicrafts,Carved Photo Frame,1,"Frame ka ek corner khul gaya aur glass beech se crack hai.",Product Damage
+UN-018,2026-11-23,Wooden Handicrafts,Wooden Coaster Holder,2,"Sandpaper theek se nahi mara, haath mein khurdura lagta hai.",Stitching & Finishing
+UN-019,2026-11-24,Wooden Handicrafts,Carved Bookends,1,"Owl design bookends ke badle plain elephant statue aa gaya.",Wrong Item
+UN-020,2026-11-24,Wooden Handicrafts,Jewellery Box,5,"Meenakari inlay aur sheesham finish dono lajawab hain.",Positive Feedback
+UN-021,2026-11-25,Brass & Metalwork,Brass Puja Thali,2,"Thali par pehle se kaale dhabbe pade hain jaise purana stock ho.",Material Quality
+UN-022,2026-11-25,Brass & Metalwork,Antique Urli Bowl,2,"Weight bahut kam hai, lagta hai patli sheet ka brass hai.",Material Quality
+UN-023,2026-11-26,Brass & Metalwork,Brass Temple Bell,3,"Finish thoda dark matte hai jabki photo shiny gold dikhati hai.",Colour Mismatch
+UN-024,2026-11-26,Brass & Metalwork,Meenakari Diya Set,5,"Diwali par sabko diya set pasand aaya, ekdum heavy brass hai.",Positive Feedback
+UN-025,2026-11-27,Blue Pottery,Tea Mug,2,"Mug chhota hai aur thoda ajeeb taste lagta hai chai mein, colour bhi dull hai.",Colour Mismatch
+UN-026,2026-11-27,Block Print Textiles,Table Cover,3,"Theek hi hai, par jo ummeed thi woh baat nahi bani.",Unclear Complaint
+UN-027,2026-11-28,Zari Embroidery,Cushion Cover,3,"Gift dene layak hai ya nahi samajh nahi aa raha, mixed sa laga.",Unclear Complaint
+UN-028,2026-11-28,Wooden Handicrafts,Serving Tray,3,"Price ke hisaab se thoda so-so laga, kuch khaas nahi.",Unclear Complaint
+UN-029,2026-11-29,Brass & Metalwork,Brass Lamp,3,"Okayish, could be better.",Unclear Complaint
+UN-030,2026-11-29,Unknown,Craft Box,3,"Hmm not sure about this one, friend ne bola dekh lena.",Unclear Complaint
